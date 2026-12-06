@@ -1,0 +1,18 @@
+{
+  "name": "federatedstream/nextcloud-app",
+  "description": "Federated file transfer optimisation for incoming Nextcloud shares",
+  "type": "project",
+  "license": "AGPL-3.0-or-later",
+  "require": {
+    "php": ">=8.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "OCA\\FederatedStream\\": "lib/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
+  "version": "0.6.0"
+}

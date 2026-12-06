@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+    <id>federatedstream</id>
+    <name>FederatedStream</name>
+    <summary lang="en">Optimise file transfers on incoming federated shares</summary>
+    <summary lang="fr">Optimise les transferts de fichiers sur les partages fédérés</summary>
+    <description lang="en"><![CDATA[
+# FederatedStream
+
+FederatedStream improves file transfers when working with folders shared from another Nextcloud server.
+
+## Features
+
+- Progressive delivery of compatible files stored on incoming federated shares.
+- Direct streaming of compatible, non-chunked uploads to the shared storage.
+- Optional exclusions for office and document formats.
+- Uses Nextcloud's normal permission checks and file publication workflow.
+
+## Compatibility
+
+- Nextcloud Server **35.x**
+- PHP **8.3 or later**
+
+This release supports Nextcloud Server 35.x only. Other major versions are not currently supported.
+
+## Limitations
+
+- Chunked WebDAV uploads are handled by Nextcloud's normal upload workflow and are not streamed by this app.
+- PHP, the web server, reverse proxies or antivirus software may still use temporary storage. This app avoids its own full-file staging copy; it cannot guarantee zero temporary disk writes by the entire server stack.
+- Office/document files can be left on Nextcloud's normal processing path using the optional extension filter.
+
+See the README and documentation included with the app for installation, configuration and security notes.
+]]></description>
+    <description lang="fr"><![CDATA[
+# FederatedStream
+
+FederatedStream améliore les transferts de fichiers lorsque vous travaillez avec des dossiers partagés depuis un autre serveur Nextcloud.
+
+## Fonctionnalités
+
+- Transmission progressive des fichiers compatibles présents dans les partages fédérés entrants.
+- Envoi direct des fichiers compatibles (non fractionnés) vers le stockage partagé.
+- Exclusion facultative des formats bureautiques et documentaires.
+- Conservation des contrôles d'accès et du processus normal de publication des fichiers de Nextcloud.
+
+## Compatibilité
+
+- Nextcloud Server **35.x**
+- PHP **8.3 ou ultérieur**
+
+Cette version prend uniquement en charge Nextcloud Server 35.x. Les autres versions majeures ne sont pas actuellement prises en charge.
+
+## Limites
+
+- Les envois WebDAV fractionnés restent gérés par le mécanisme normal de Nextcloud et ne sont pas relayés par cette application.
+- PHP, le serveur web, les reverse proxies ou l'antivirus peuvent encore utiliser un stockage temporaire. L'application évite sa propre copie complète de staging, mais ne peut pas garantir l'absence de toute écriture temporaire dans l'ensemble de la pile serveur.
+- Les fichiers bureautiques peuvent rester sur le parcours habituel de Nextcloud grâce au filtre d'extensions facultatif.
+
+Consultez le README et la documentation fournis avec l'application pour l'installation, la configuration et la sécurité.
+]]></description>
+    <version>0.6.0</version>
+    <licence>AGPL-3.0-or-later</licence>
+    <author>FederatedStream contributors</author>
+    <namespace>FederatedStream</namespace>
+    <category>files</category>
+    <bugs>https://github.com/REPLACE-WITH-OWNER/federatedstream/issues</bugs>
+    <dependencies>
+        <nextcloud min-version="35" max-version="35" />
+        <php min-version="8.3" />
+    </dependencies>
+    <settings>
+        <admin>OCA\FederatedStream\Settings\AdminSettings</admin>
+    </settings>
+</info>

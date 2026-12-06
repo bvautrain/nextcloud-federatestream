@@ -1,0 +1,23 @@
+#federatedstream-admin .federatedstream-card {
+    max-width: 860px;
+    margin: 18px 0;
+    padding: 18px;
+    border: 1px solid var(--color-border, #ddd);
+    border-radius: var(--border-radius-large, 12px);
+}
+#federatedstream-admin .federatedstream-card h3 { margin-top: 0; }
+#federatedstream-admin .federatedstream-setting { margin: 14px 0 20px; }
+#federatedstream-admin .federatedstream-setting > label { display: flex; align-items: flex-start; gap: 8px; }
+#federatedstream-admin .federatedstream-setting input[type=checkbox] { margin-top: 3px; }
+#federatedstream-admin .federatedstream-help { margin: 6px 0 0 26px; color: var(--color-text-maxcontrast, #666); max-width: 760px; }
+#federatedstream-admin .federatedstream-subsetting { margin: 12px 0 0 26px; }
+#federatedstream-admin .federatedstream-subsetting[hidden] { display: none; }
+#federatedstream-admin .federatedstream-extensions { display: block; width: min(100%, 560px); margin: 8px 0; font-family: var(--font-monospace, monospace); }
+#federatedstream-admin .federatedstream-advanced { max-width: 860px; margin: 22px 0; }
+#federatedstream-admin .federatedstream-advanced > summary { cursor: pointer; font-weight: 600; padding: 8px 0; }
+#federatedstream-admin .federatedstream-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; max-width: 760px; margin: 12px 0 18px; }
+#federatedstream-admin .federatedstream-grid label { display: grid; gap: 6px; }
+#federatedstream-admin .federatedstream-grid input, #federatedstream-admin input[type=number] { max-width: 240px; }
+#federatedstream-admin .federatedstream-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+#federatedstream-admin #federatedstream-result.error { color: var(--color-error, #b91c1c); }
+#federatedstream-admin .federatedstream-note { margin-top: 18px; max-width: 860px; color: var(--color-text-maxcontrast, #666); }
